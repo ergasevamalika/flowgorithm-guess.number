@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="guess-num."/>
+        <attribute name="authors" value="Ergasheva-Malika"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-11 03:46:07 "/>
+        <attribute name="created" value="RXJnYXNoZXZhLU1hbGlrYTtQQy0wMjsyMDI2LTEyLTExOyIwMzoyODo1MSAiOzMwMzM="/>
+        <attribute name="edited" value="RXJnYXNoZXZhLU1hbGlrYTtQQy0wMjsyMDI2LTEyLTExOyIwMzo0NjowNyAiOzE7MzE0Mg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;&#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086;? &quot;" newline="True"/>
+            <declare name="zagadannoe, dogadka" type="Integer" array="False" size=""/>
+            <input variable="zagadannoe"/>
+            <assign variable="dogadka" expression="85"/>
+            <if expression="dogadka == zagadannoe">
+                <then>
+                    <output expression="&quot;&#1091;&#1075;&#1072;&#1076;&#1072;&#1083;! &#1055;&#1086;&#1087;&#1099;&#1090;&#1086;&#1082;:1&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;&#1085;&#1077; &#1091;&#1075;&#1072;&#1076;&#1072;&#1083;!&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
